@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/png" href="images/quiz-icon.png" />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="start-screen active">
+        <h1>Quiz Time!</h1>
+        <p>Test your knowledge with these fun questions</p>
+        <button id="start-btn">Start Quiz</button>
+      </div>
+
+      <div class="question-screen">
+        <div class="question-header">
+          <h1 class="question-text" id="question_text">
+            What is the capital of france?
+          </h1>
+          <div class="question-detail">
+            <p>
+              Question <span id="currentQuestion">1</span> of
+              <span id="maxQuestion">5</span>
+            </p>
+
+            <p>Score: <span id="score">0</span></p>
+          </div>
+        </div>
+        <div class="answers-container">
+          <!-- <button class="answer-btn correct">Java</button>
+          <button class="answer-btn incorrect">Java</button>
+          <button class="answer-btn">Java</button>
+          <button class="answer-btn">Java</button> -->
+        </div>
+        <div class="progress-bar">
+          <div class="progress"></div>
+        </div>
+      </div>
+
+      <div class="result-screen">
+        <h1>Quiz Result</h1>
+        <div class="result-content">
+          <p>
+            You scored <span id="score-result">0</span> out of
+            <span id="maxQuestion">5</span>
+          </p>
+
+          <h2 id="result-message">Good Effort! Keep Learning!</h2>
+        </div>
+        <button id="restart-btn" class="restart-btn">Restart Quiz</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
